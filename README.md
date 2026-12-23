@@ -1,0 +1,23 @@
+# SHC2 Community Patch
+
+A free community patch for **Stronghold Crusader 2** (Steam), by PegaSuS22.
+
+It repairs faults of the game, rebalances units and economy, and adds things players asked for. It contains **no files of the game**, only the changes. You need your own copy of the game.
+
+## How to use it
+
+1. Download the newest version under **Releases** and unpack it into one folder.
+2. Close the game and start `SHC2 Community Patch.exe`.
+3. Press **ON** to install the changes you chose, **OFF** to get the original game back, **START GAME** to play.
+
+Good to know:
+
+- In multiplayer you only see players with the same version and the same choice.
+- Press **OFF** before you open the map editor.
+- After Steam has updated the game, start the program again: it tells you if something has to be repaired.
+
+## Report a problem
+
+Open an issue and write: the version, what you did, and what happened. A crash report helps most.
+
+Stronghold Crusader 2 is a game by Firefly Studios. This is a fan project and not made by Firefly.
