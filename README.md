@@ -22,7 +22,7 @@ Good to know:
 - Online play has not been tested with two PCs yet. Play online without Hard and Extreme lords for now.
 - The replay of a long match can end differently from the match.
 - Windows may warn you, because the program has no paid signature.
-- There is no update button yet: look here for a new version, press **OFF** in the old one first.
+- New version: press **Update** in the program, then **ON**. Version 0.0.20 has no such button: download the zip here once more.
 
 ## Report a problem
 
