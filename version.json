@@ -1,7 +1,7 @@
 {
-  "version": "0.0.106-test",
+  "version": "0.0.107-test",
   "date": "2026-12-24",
-  "notes": "Update button, Ultra low lag, better replays, new numbers for many units.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.106-test/SHC2-Community-Patch-0.0.106-test.zip",
-  "sha256": "81c1c20908a4d578090ac2070444a6c0513579662dbef0291b67714db3a8fba8"
+  "notes": "Bot levels online, Fullscreen choice, tax cycles as in the original, cheaper ale, better selling prices.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.107-test/SHC2-Community-Patch-0.0.107-test.zip",
+  "sha256": "3a522180749a5dd95fb03619472e1e23552655fd5735d830405d06afe0398a04"
 }
