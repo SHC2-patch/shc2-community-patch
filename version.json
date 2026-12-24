@@ -1,6 +1,7 @@
 {
-  "version": "0.0.0",
-  "date": "",
-  "notes": "Nothing published yet.",
-  "download": ""
+  "version": "0.0.20-test",
+  "date": "2026-12-24",
+  "notes": "First test version.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.20-test/SHC2-Community-Patch-0.0.20-test.zip",
+  "sha256": "e2f04a96720b769ef7b1060ae711a0a3e0d0e40d6c9dbb91404a11dda14ab4fe"
 }

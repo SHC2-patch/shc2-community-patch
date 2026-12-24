@@ -6,7 +6,7 @@ It repairs faults of the game, rebalances units and economy, and adds things pla
 
 ## How to use it
 
-1. Download the newest version under **Releases** and unpack it into one folder.
+1. Download `SHC2-Community-Patch-....zip` from **[Releases](https://github.com/SHC2-patch/shc2-community-patch/releases)** (under "Assets") and unpack the whole zip into one folder.
 2. Close the game and start `SHC2 Community Patch.exe`.
 3. Press **ON** to install the changes you chose, **OFF** to get the original game back, **START GAME** to play.
 
@@ -15,6 +15,14 @@ Good to know:
 - In multiplayer you only see players with the same version and the same choice.
 - Press **OFF** before you open the map editor.
 - After Steam has updated the game, start the program again: it tells you if something has to be repaired.
+
+## This is a test version
+
+- Many changes are checked by tests but not yet looked at in a real match.
+- Online play has not been tested with two PCs yet. Play online without Hard and Extreme lords for now.
+- The replay of a long match can end differently from the match.
+- Windows may warn you, because the program has no paid signature.
+- There is no update button yet: look here for a new version, press **OFF** in the old one first.
 
 ## Report a problem
 
