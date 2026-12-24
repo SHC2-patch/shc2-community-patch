@@ -1,7 +1,7 @@
 {
-  "version": "0.0.69-test",
+  "version": "0.0.105-test",
   "date": "2026-12-24",
   "notes": "Update button, Ultra low lag, better replays, new numbers for many units.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.69-test/SHC2-Community-Patch-0.0.69-test.zip",
-  "sha256": "9f9213c340b4f28d5447ac355cc9b5c2bcaaf40c236b30d8a8afaba5ea4e14ed"
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.105-test/SHC2-Community-Patch-0.0.105-test.zip",
+  "sha256": "ff13c0f57554ddef872ac7152ffd461ad8a4e5e62c3184e55443f1812a648e9c"
 }
