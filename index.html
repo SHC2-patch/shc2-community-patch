@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHC2 Community Patch</title>
+<meta name="description" content="A free fan patch for Stronghold Crusader 2, by PegaSuS22.">
+<style>
+:root { --stone: #dfe3dc; --ink: #1d2321; --red: #7a1f16; --green: #2f5f34; --line: #aab3aa; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--stone); color: var(--ink); font: 18px/1.55 "Segoe UI", system-ui, sans-serif; }
+header { background: var(--red); color: #fff; padding: 48px 20px 40px; }
+header > div, main, footer { max-width: 680px; margin: 0 auto; }
+h1 { font: 700 clamp(34px, 9vw, 56px)/1.05 Constantia, Georgia, serif; margin: 0 0 12px; }
+header p { margin: 0 0 28px; max-width: 34em; }
+.get { display: inline-block; background: #fff; color: var(--red); font-weight: 700; font-size: 21px; padding: 15px 28px; text-decoration: none; border-radius: 4px; }
+.get:hover { background: #f3e9e6; }
+a:focus-visible { outline: 3px solid #1f5fae; outline-offset: 3px; }
+#version { margin: 14px 0 0; font-size: 16px; }
+main { padding: 12px 20px 32px; }
+h2 { font: 700 26px/1.2 Constantia, Georgia, serif; margin: 34px 0 10px; }
+ol, ul { padding-left: 1.3em; margin: 0; }
+li { margin: 7px 0; }
+.on { color: var(--green); } .off { color: var(--red); }
+footer { padding: 18px 20px 48px; border-top: 1px solid var(--line); font-size: 15px; }
+main a, footer a { color: var(--red); }
+</style>
+</head>
+<body>
+<header><div>
+<h1>SHC2 Community Patch</h1>
+<p>A free fan patch for Stronghold Crusader 2 on Steam, by PegaSuS22. It repairs faults, rebalances units and economy, and lets you watch your matches again.</p>
+<a class="get" id="get" href="https://github.com/SHC2-patch/shc2-community-patch/releases">Download the patch</a>
+<p id="version">Test version, for Windows</p>
+</div></header>
+<main>
+<h2>Install it</h2>
+<ol>
+<li>Download the zip on your PC and unpack all of it into one folder.</li>
+<li>Close the game and start <strong>SHC2 Community Patch.exe</strong>.</li>
+<li>Press <strong class="on">ON</strong>, then <strong>START GAME</strong>. <strong class="off">OFF</strong> gives you the original game back.</li>
+</ol>
+<h2>Play online with a friend</h2>
+<ul>
+<li>Both need the same version and the same choice in the app. Otherwise you do not see each other's games.</li>
+<li>Online play is not tested yet. Leave out Hard and Extreme computer lords for now.</li>
+</ul>
+<h2>Before you start</h2>
+<ul>
+<li>This is a test version. Many changes have not been looked at in a real match yet.</li>
+<li>The replay of a long match can end differently from the match.</li>
+<li>Windows may warn you, because the program has no paid signature.</li>
+<li>For a new version, press OFF in the old one first, then download again here.</li>
+<li>Press OFF before you open the map editor.</li>
+</ul>
+<h2>Something wrong?</h2>
+<p><a href="https://github.com/SHC2-patch/shc2-community-patch/issues">Report it here</a>: the version, what you did and what happened.</p>
+</main>
+<footer>Stronghold Crusader 2 is a game by Firefly Studios. This is a fan project, not made by Firefly. The download contains no files of the game; you need your own copy.</footer>
+<script>
+fetch('version.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (v) {
+  if (!v.download || v.download.indexOf('https://github.com/SHC2-patch/shc2-community-patch/releases/download/') !== 0) return;
+  document.getElementById('get').href = v.download;
+  document.getElementById('version').textContent = 'Version ' + v.version + ', ' + v.date + ', for Windows';
+}).catch(function () {});
+</script>
+</body>
+</html>
