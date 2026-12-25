@@ -1,7 +1,7 @@
 {
-  "version": "0.0.113-test",
+  "version": "0.0.114-test",
   "date": "2026-12-25",
-  "notes": "Siege engines obey: attack move, trebuchets drive up, rams break building after building. New: keep your settings, share them with a link, online replays.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.113-test/SHC2-Community-Patch-0.0.113-test.zip",
-  "sha256": "03bc94a8896628d6e7a99a288b257106410d05f8c1456b08e8051e95e14373a2"
+  "notes": "Repaired: with Bug fixes only the game crashed at the start of a match. New numbers for siege engines and soldiers.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.114-test/SHC2-Community-Patch-0.0.114-test.zip",
+  "sha256": "5f1f7875994f2405a7ed0936fa6f4acdbc7a401e766e3760de2a40884ae13f6e"
 }
