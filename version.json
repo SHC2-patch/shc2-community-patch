@@ -1,7 +1,7 @@
 {
-  "version": "0.0.109-test",
+  "version": "0.0.110-test",
   "date": "2026-12-25",
-  "notes": "New economy: rations, taxes 5 to 7, quarry and iron mine, selling prices.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.109-test/SHC2-Community-Patch-0.0.109-test.zip",
-  "sha256": "74d00eae88a3dd72999911ad0453a02ffa040c4c11ade0ab8b2c98c5b297b23f"
+  "notes": "Stakes no longer stop a whole ballista shot, two faults of the game repaired.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.110-test/SHC2-Community-Patch-0.0.110-test.zip",
+  "sha256": "b02ba9fc638cd4bd5f874fabfb14c427fa60c23e66eed2b6bde9b72306337c65"
 }
