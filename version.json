@@ -1,7 +1,7 @@
 {
-  "version": "0.0.110-test",
+  "version": "0.0.111-test",
   "date": "2026-12-25",
-  "notes": "Stakes no longer stop a whole ballista shot, two faults of the game repaired.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.110-test/SHC2-Community-Patch-0.0.110-test.zip",
-  "sha256": "b02ba9fc638cd4bd5f874fabfb14c427fa60c23e66eed2b6bde9b72306337c65"
+  "notes": "The ballista no longer breaks towers; new unit numbers from two hours of matches.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.111-test/SHC2-Community-Patch-0.0.111-test.zip",
+  "sha256": "f9a95bbbf3f7976694946222ad073169d3cf47726d6504d49e2a5e011d056645"
 }
