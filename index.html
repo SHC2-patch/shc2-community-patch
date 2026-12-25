@@ -24,6 +24,7 @@ li { margin: 7px 0; }
 .on { color: var(--green); } .off { color: var(--red); }
 footer { padding: 18px 20px 48px; border-top: 1px solid var(--line); font-size: 15px; }
 main a, footer a { color: var(--red); }
+#copy { font: inherit; font-weight: 700; padding: 6px 16px; border: 0; border-radius: 4px; background: var(--red); color: #fff; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -34,6 +35,14 @@ main a, footer a { color: var(--red); }
 <p id="version">Test version, for Windows</p>
 </div></header>
 <main>
+<section id="set" hidden>
+<h2>A friend shared settings with you</h2>
+<ol>
+<li id="need">You need the patch: download it above and unpack it.</li>
+<li>Press this button: <button id="copy" type="button">Copy the link</button> <span id="done" role="status"></span></li>
+<li>In the program press <strong>Use a friend's link</strong>, then <strong class="on">ON</strong>. Now you both play the same.</li>
+</ol>
+</section>
 <h2>Install it</h2>
 <ol>
 <li>Download the zip on your PC and unpack all of it into one folder.</li>
@@ -43,6 +52,7 @@ main a, footer a { color: var(--red); }
 <h2>Play online with a friend</h2>
 <ul>
 <li>Both need the same version and the same choice in the app. Otherwise you do not see each other's games.</li>
+<li>Own choice? Press <strong>Copy link for a friend</strong> in the program and send the link. Your friend gets the same ticks.</li>
 <li>Online play was tested with two PCs in four matches. With 3 or more people it has not been tested yet.</li>
 </ul>
 <h2>Before you start</h2>
@@ -58,6 +68,16 @@ main a, footer a { color: var(--red); }
 </main>
 <footer>Stronghold Crusader 2 is a game by Firefly Studios. This is a fan project, not made by Firefly. The download contains no files of the game; you need your own copy.</footer>
 <script>
+var set = /^#set=(\d+\.\d+\.\d+)(-[a-z]+)?\.[A-Za-z0-9_-]+\.[0-9a-f]{10}$/.exec(location.hash);
+if (set) {
+  document.getElementById('set').hidden = false;
+  document.getElementById('need').textContent = 'You need version ' + set[1] + ' of the patch. You do not have it? Download it above and unpack it. You have an older one? Press Update in the program.';
+  document.getElementById('copy').onclick = function () {
+    var say = function (t) { document.getElementById('done').textContent = t; };
+    if (!navigator.clipboard) { say('Please copy the address of this page.'); return; }
+    navigator.clipboard.writeText(location.href).then(function () { say('Copied.'); }, function () { say('Please copy the address of this page.'); });
+  };
+}
 fetch('version.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (v) {
   if (!v.download || v.download.indexOf('https://github.com/SHC2-patch/shc2-community-patch/releases/download/') !== 0) return;
   document.getElementById('get').href = v.download;

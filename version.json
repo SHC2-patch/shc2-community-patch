@@ -1,7 +1,7 @@
 {
-  "version": "0.0.112-test",
+  "version": "0.0.113-test",
   "date": "2026-12-25",
-  "notes": "Soldiers attack peasants, disbanded men no longer hang in the air, ranger and archer numbers.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.112-test/SHC2-Community-Patch-0.0.112-test.zip",
-  "sha256": "6016b7446afb1e08bb6f9eb9da48e4b5d881dd7038053efe485b9ebdb9101a50"
+  "notes": "Siege engines obey: attack move, trebuchets drive up, rams break building after building. New: keep your settings, share them with a link, online replays.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.113-test/SHC2-Community-Patch-0.0.113-test.zip",
+  "sha256": "03bc94a8896628d6e7a99a288b257106410d05f8c1456b08e8051e95e14373a2"
 }
