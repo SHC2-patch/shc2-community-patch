@@ -1,7 +1,7 @@
 {
-  "version": "0.0.114-test",
-  "date": "2026-12-25",
-  "notes": "Repaired: with Bug fixes only the game crashed at the start of a match. New numbers for siege engines and soldiers.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.114-test/SHC2-Community-Patch-0.0.114-test.zip",
-  "sha256": "5f1f7875994f2405a7ed0936fa6f4acdbc7a401e766e3760de2a40884ae13f6e"
+  "version": "0.0.115-test",
+  "date": "2026-12-26",
+  "notes": "Online the host no longer has faster orders, tax and food bars react at once for guests. Rams attack walls and do not stand still. New numbers for siege engines and soldiers.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.115-test/SHC2-Community-Patch-0.0.115-test.zip",
+  "sha256": "64b1f13068a35f85fcd82fb4efe6b30494480b28db7cd14de11e778653c9135d"
 }
