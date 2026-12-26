@@ -1,7 +1,7 @@
 {
-  "version": "0.0.115-test",
+  "version": "0.0.116-test",
   "date": "2026-12-26",
-  "notes": "Online the host no longer has faster orders, tax and food bars react at once for guests. Rams attack walls and do not stand still. New numbers for siege engines and soldiers.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.115-test/SHC2-Community-Patch-0.0.115-test.zip",
-  "sha256": "64b1f13068a35f85fcd82fb4efe6b30494480b28db7cd14de11e778653c9135d"
+  "notes": "Crossbowmen on hold shoot faster after 8 seconds of standing still. Hurt Sassanid knights ride faster. Healers seek wounded units by themselves. Shift + patrol over several points. The space bar walks through the last fights.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.116-test/SHC2-Community-Patch-0.0.116-test.zip",
+  "sha256": "f7356622472f2ce7840bd1f622426016aea075538e13711529248d0afd46381c"
 }
