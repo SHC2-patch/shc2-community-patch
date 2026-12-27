@@ -1,7 +1,7 @@
 {
-  "version": "0.0.116-test",
-  "date": "2026-12-26",
+  "version": "0.0.117-test",
+  "date": "2026-12-27",
   "notes": "Crossbowmen on hold shoot faster after 8 seconds of standing still. Hurt Sassanid knights ride faster. Healers seek wounded units by themselves. Shift + patrol over several points. The space bar walks through the last fights.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.116-test/SHC2-Community-Patch-0.0.116-test.zip",
-  "sha256": "f7356622472f2ce7840bd1f622426016aea075538e13711529248d0afd46381c"
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.117-test/SHC2-Community-Patch-0.0.117-test.zip",
+  "sha256": "bc2e49e93bde14bf8651888c12ed8ce06bde5c0fa5296750e7cfe05095e31898"
 }
