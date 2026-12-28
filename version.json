@@ -1,7 +1,7 @@
 {
-  "version": "0.0.121-test",
+  "version": "0.0.122-test",
   "date": "2026-12-28",
-  "notes": "Great Sultan is stronger, with crossbowmen of his own; Templar Lord a little weaker; free gold of the Ultimate lords in balance.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.121-test/SHC2-Community-Patch-0.0.121-test.zip",
-  "sha256": "5495a40ff466a9a0fa89c1281b417e5bac556ce7e807d370c5a0d1dd9b489e7d"
+  "notes": "Shooters on an attack move: in Bug fixes only the last crossbowmen walk on 1 tile at the most and archers 2; in Full balance they stand close together again.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.122-test/SHC2-Community-Patch-0.0.122-test.zip",
+  "sha256": "9e5fe7bf9076d90e2c6996ec440cb2cb8fea988d224de4069d03458b695f4b3f"
 }
