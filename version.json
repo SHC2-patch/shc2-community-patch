@@ -1,7 +1,7 @@
 {
-  "version": "0.0.122-test",
+  "version": "0.0.123-test",
   "date": "2026-12-28",
-  "notes": "Shooters on an attack move: in Bug fixes only the last crossbowmen walk on 1 tile at the most and archers 2; in Full balance they stand close together again.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.122-test/SHC2-Community-Patch-0.0.122-test.zip",
-  "sha256": "9e5fe7bf9076d90e2c6996ec440cb2cb8fea988d224de4069d03458b695f4b3f"
+  "notes": "Full balance: shooters stand close together on an attack move and crossbowmen let go of an enemy out of range, as before 0.0.120. Both new rules are in Bug fixes only.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.123-test/SHC2-Community-Patch-0.0.123-test.zip",
+  "sha256": "004a7ec9d4da23688837be6f485a6c52e3b640c62772126178bcacf1d4bd4bd8"
 }
