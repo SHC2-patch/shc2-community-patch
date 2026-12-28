@@ -1,7 +1,7 @@
 {
-  "version": "0.0.117-test",
-  "date": "2026-12-27",
-  "notes": "Crossbowmen on hold shoot faster after 8 seconds of standing still. Hurt Sassanid knights ride faster. Healers seek wounded units by themselves. Shift + patrol over several points. The space bar walks through the last fights.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.117-test/SHC2-Community-Patch-0.0.117-test.zip",
-  "sha256": "bc2e49e93bde14bf8651888c12ed8ce06bde5c0fa5296750e7cfe05095e31898"
+  "version": "0.0.118-test",
+  "date": "2026-12-28",
+  "notes": "Important crash fixes. Four new Ultimate computer lords, and all computer lords play smarter. Healers no longer get stuck. No black ground after fires, less lag. Online matches with computer lords are not tested yet.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.118-test/SHC2-Community-Patch-0.0.118-test.zip",
+  "sha256": "889d3094bb130caf0111e8bc30a8e68b38c0400b3ea01bc37a3c74881f67041d"
 }

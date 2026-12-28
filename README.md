@@ -19,7 +19,7 @@ Good to know:
 ## This is a test version
 
 - Many changes are checked by tests but not yet looked at in a real match.
-- Online play was tested with two PCs in four matches. With 3 or more people it has not been tested yet.
+- Online play was tested with two PCs in four matches of older versions. With 3 or more people, and with computer lords in an online match of 0.0.118, it has not been tested yet: such a match may go out of sync.
 - The replay of a long match can end differently from the match.
 - Windows may warn you, because the program has no paid signature.
 - New version: press **Update** in the program, then **ON**. Version 0.0.20 has no such button: download the zip here once more.
