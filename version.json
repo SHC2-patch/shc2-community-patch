@@ -1,7 +1,7 @@
 {
-  "version": "0.0.119-test",
+  "version": "0.0.120-test",
   "date": "2026-12-28",
-  "notes": "Bug fixes only is complete: the original game with all repairs of faults, crashes, lag and online play, and shooters who no longer squeeze into one line. Online matches with computer lords are not tested yet.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.119-test/SHC2-Community-Patch-0.0.119-test.zip",
-  "sha256": "12ffc821cd16b1ad923fb3a23c2c69777b8c6eaa72c43fa4ff4691ec1e1a4bd4"
+  "notes": "Full balance has every change now: shooters on an attack move no longer squeeze into one line, and crossbowmen hit back at archers who draw back. Online matches with computer lords are not tested yet.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.120-test/SHC2-Community-Patch-0.0.120-test.zip",
+  "sha256": "33d8fac3c4572d243d57cae3ee1330c450f0c57ad107ecc8f8ecad8cee31574d"
 }
