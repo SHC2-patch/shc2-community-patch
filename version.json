@@ -1,7 +1,7 @@
 {
-  "version": "0.0.120-test",
+  "version": "0.0.121-test",
   "date": "2026-12-28",
-  "notes": "Full balance has every change now: shooters on an attack move no longer squeeze into one line, and crossbowmen hit back at archers who draw back. Online matches with computer lords are not tested yet.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.120-test/SHC2-Community-Patch-0.0.120-test.zip",
-  "sha256": "33d8fac3c4572d243d57cae3ee1330c450f0c57ad107ecc8f8ecad8cee31574d"
+  "notes": "Great Sultan is stronger, with crossbowmen of his own; Templar Lord a little weaker; free gold of the Ultimate lords in balance.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.121-test/SHC2-Community-Patch-0.0.121-test.zip",
+  "sha256": "5495a40ff466a9a0fa89c1281b417e5bac556ce7e807d370c5a0d1dd9b489e7d"
 }
