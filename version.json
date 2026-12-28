@@ -1,7 +1,7 @@
 {
-  "version": "0.0.123-test",
+  "version": "0.0.124-test",
   "date": "2026-12-28",
-  "notes": "Full balance: shooters stand close together on an attack move and crossbowmen let go of an enemy out of range, as before 0.0.120. Both new rules are in Bug fixes only.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.123-test/SHC2-Community-Patch-0.0.123-test.zip",
-  "sha256": "004a7ec9d4da23688837be6f485a6c52e3b640c62772126178bcacf1d4bd4bd8"
+  "notes": "Two new buildings: Quartermaster's Tower (cheaper soldiers) and Hospitaller's Tent (more health for melee). Siege camp 200 gold, wider zoom, a crash fixed.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.124-test/SHC2-Community-Patch-0.0.124-test.zip",
+  "sha256": "aebf2a96c9f7d25490ee02200ecb193045f98ce4c820e9c31f44663b85e1dd3d"
 }
