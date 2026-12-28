@@ -16,6 +16,11 @@ Good to know:
 - Press **OFF** before you open the map editor.
 - After Steam has updated the game, start the program again: it tells you if something has to be repaired.
 
+## Read about it
+
+- **[Guide by PegaSuS22 (PDF)](https://shc2-patch.github.io/shc2-community-patch/guide.pdf)**: the new economy, what to build, taxes and all units.
+- **[All changes (PDF)](https://shc2-patch.github.io/shc2-community-patch/changes.pdf)**: what is different from the original game, and why.
+
 ## This is a test version
 
 - Many changes are checked by tests but not yet looked at in a real match.
