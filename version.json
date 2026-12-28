@@ -1,7 +1,7 @@
 {
-  "version": "0.0.126-test",
+  "version": "0.0.127-test",
   "date": "2026-12-28",
-  "notes": "New economy: smoother tax curve with help for small towns, new prices for wheat, flour, hops and pitch, pitch rig carries 7, apothecary uses less pitch. Overtaxing (selling people) heavily nerfed. Hospitaller's Tent 10 % health for 500, 1,000, 1,500 gold. Man trap 8,400 shared damage for 30 gold. Since 0.0.124: Quartermaster's Tower and Hospitaller's Tent, siege camp 200 gold, wider zoom.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.126-test/SHC2-Community-Patch-0.0.126-test.zip",
-  "sha256": "ff1bf7d4fba3146416d11dd07690060a21d231fa008f1b8d7072a9a1e89393b1"
+  "notes": "Ultimate lords attack more often and with bigger armies, all computer lords build the two new buildings and use the apothecary, bots of one team share gold, sound works when you zoom out. New numbers for spearman, fire ballista, oil pot thrower, Templar, Sassanid knight, healer, war wolf and all lords. Since 0.0.124: new economy: smoother tax curve with help for small towns, new prices for wheat, flour, hops and pitch, pitch rig carries 7, apothecary uses less pitch. Overtaxing (selling people) heavily nerfed. Hospitaller's Tent 10 % health for 500, 1,000, 1,500 gold. Man trap 8,400 shared damage for 30 gold. Since 0.0.124: Quartermaster's Tower and Hospitaller's Tent, siege camp 200 gold, wider zoom.",
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.127-test/SHC2-Community-Patch-0.0.127-test.zip",
+  "sha256": "194753572d03858c3c0f5c9a52c65a1132e2b609a8b4db33bc8b8706eb2408a4"
 }
