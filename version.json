@@ -1,7 +1,7 @@
 {
-  "version": "0.0.128-test",
+  "version": "0.0.129-test",
   "date": "2026-12-29",
   "notes": "Three new late buildings (Engineers' Guild, Marksmen's Hall, Masons' Lodge), four towers for everybody, stronger walls and engine towers. Ultimate lords: fewer but better units, own strengths, castles with all towers and guards on all of them. Nobody can go past the troop limit any more, W A S D move the view again, own hotkeys (button Keys), enemies inside a siege camp can be clicked, rams break the wall in front first.",
-  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.128-test/SHC2-Community-Patch-0.0.128-test.zip",
-  "sha256": "96afc56a501d1b2f8bd4c0ef4e4c2d03dcfc55a2306d3d24b7d84483b2ea635a"
+  "download": "https://github.com/SHC2-patch/shc2-community-patch/releases/download/v0.0.129-test/SHC2-Community-Patch-0.0.129-test.zip",
+  "sha256": "b6010aa277e5e33dcc0f5c14a35b87458463f835ec56e3dd0458ddaaab35bf56"
 }
